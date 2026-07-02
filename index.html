@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Surpresa para Esther ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- TELA 1 -->
+    <div class="tela ativa" id="tela1">
+
+        <h1>❤️ Bem-vinda ❤️</h1>
+
+        <p>Responda tudo com carinho 😍</p>
+
+        <input
+            type="text"
+            id="nome"
+            placeholder="Seu nome">
+
+        <input
+            type="text"
+            id="sobrenome"
+            placeholder="Seu sobrenome">
+
+        <input
+            type="number"
+            id="idade"
+            placeholder="Sua idade">
+
+        <input
+            type="number"
+            id="beleza"
+            placeholder="Nível de beleza">
+
+        <button onclick="validarBeleza()">
+            Continuar ❤️
+        </button>
+
+    </div>
+
+    <!-- TELA 2 -->
+    <div class="tela" id="tela2">
+
+        <h1>❤️ Sobre seu Noivo ❤️</h1>
+
+        <input
+            type="text"
+            id="nome"
+            placeholder="Nome do seu noivo">
+
+        <input
+            type="text"
+            id="sobrenome"
+            placeholder="Sobrenome">
+
+        <input
+            type="number"
+            id="idadeJoao"
+            placeholder="Idade">
+
+        <input
+            type="number"
+            id="amor"
+            placeholder="Quanto você ama o João?">
+
+        <button onclick="proximaTela(2)">
+            Continuar ❤️
+        </button>
+
+    </div>
+
+    <!-- TELA 3 -->
+
+    <div class="tela" id="tela3">
+
+        <h1>💖 O que você ama no João?</h1>
+
+        <textarea
+            id="amor1"
+            placeholder="Primeira coisa..."></textarea>
+
+        <textarea
+            id="amor2"
+            placeholder="Segunda coisa..."></textarea>
+
+        <textarea
+            id="amor3"
+            placeholder="Terceira coisa..."></textarea>
+
+        <button onclick="proximaTela(3)">
+            Continuar ❤️
+        </button>
+
+    </div>
+
+    <!-- TELA 4 -->
+
+    <div class="tela" id="tela4">
+
+        <h1>Nosso Momento 😏😏</h1>
+
+        <textarea
+            id="pergunta1"
+            placeholder="O que o João faz que te dixa maluca"></textarea>
+
+        <textarea
+            id="pergunta2"
+            placeholder="Se vocês estivessem juntos hoje, como gostariam de aproveitar esse momento?"></textarea>
+
+        <button onclick="proximaTela(4)">
+            Continuar ❤️
+        </button>
+
+    </div>
+
+    <!-- TELA 5 -->
+
+    <div class="tela" id="tela5">
+
+        <h1>💌 Última Missão</h1>
+
+        <p>Deixe uma mensagem para o João ❤️</p>
+
+        <textarea
+            id="mensagem"
+            placeholder="Escreva sua mensagem..."></textarea>
+
+        <button id="btnWhatsapp">
+            📱 Enviar para o João
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
